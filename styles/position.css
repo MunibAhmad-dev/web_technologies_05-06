@@ -1,0 +1,14 @@
+.relative-box {
+  position: relative;
+}
+
+.absolute-box {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.fixed-header {
+  position: fixed;
+  top: 0;
+}
